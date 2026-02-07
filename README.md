@@ -1,8 +1,6 @@
 # Modelling Ward-Level Leave Vote Share in the 2016 UK EU Referendum
 
-Course project for STAT0023 (Computing for Practical Statistics), UCL 2024/25.
-
-We analyse 1,070 UK electoral wards from the 2016 EU referendum, combining voting results with demographic and socioeconomic covariates to:
+Analysed 1,070 UK electoral wards from the 2016 EU referendum, combining voting results with demographic and socioeconomic covariates to:
 - explain how age, education, renting, unemployment, ethnicity and region relate to Leave vote share;
 - predict the proportion of Leave votes for 267 wards with missing outcomes.
 
